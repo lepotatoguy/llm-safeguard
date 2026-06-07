@@ -1,0 +1,43 @@
+# Environment
+.env
+*.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Conda / virtualenv
+.venv/
+venv/
+env/
+
+# Model cache (sentence-transformers, HuggingFace)
+.cache/
+model_cache/
+*.pt
+*.bin
+*.safetensors
+
+# Test / build cache
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/

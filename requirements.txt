@@ -1,0 +1,13 @@
+anthropic>=0.40.0
+sentence-transformers==3.0.1
+transformers==4.43.3
+torch==2.2.2
+fastapi==0.112.0
+uvicorn==0.30.6
+pydantic==2.8.2
+streamlit==1.37.0
+python-dotenv==1.0.1
+pytest==8.3.2
+numpy==1.26.4
+pandas==2.2.2
+requests==2.32.3
